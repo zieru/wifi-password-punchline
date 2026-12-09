@@ -6,6 +6,7 @@ It prints exactly one joke, deterministically, and exits.
 The line is fixed on purpose: the same input must always give the same joke.
 """
 
+# The joke: the new password is so unguessable that its own owner is locked out too.
 PUNCHLINE = "I changed the Wi-Fi password to something nobody could guess \u2014 now that includes me."
 
 
